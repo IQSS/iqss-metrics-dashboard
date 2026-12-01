@@ -1,9 +1,11 @@
 id	Your Harvard status/appointment	count	fraction	percentage
-1	Graduate student: Masters	47	0.28	28%
-2	Graduate student: Doctorate	37	0.22	22%
-3	Staff	18	0.11	11%
-4	Alum or Emeritus	11	0.07	7%
-5	Undergraduate student	10	0.06	6%
-6	Faculty	9	0.05	5%
-7	Other Affliate	8	0.05	5%
-0	Other	26	0.15999999999999998	16%
+1	Graduate student: Doctorate	36	0.25	25%
+2	Graduate student: Masters	30	0.21	21%
+3	Staff	15	0.1	10%
+4	Undergraduate student	10	0.07	7%
+5	Faculty	9	0.06	6%
+6	Research assistant	9	0.06	6%
+7	Alum or Emeritus	9	0.06	6%
+8	Other Affliate	8	0.05	5%
+9	Post doctoral research associate	7	0.05	5%
+0	Other	13	0.09000000000000001	9%

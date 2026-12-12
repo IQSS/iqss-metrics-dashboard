@@ -1,12 +1,12 @@
 id	value	count	period
 0	Feature Support	3007	FY2026
-1	General Dataverse inquiry	425	FY2026
+1	General Dataverse inquiry	429	FY2026
 2	Data request	107	FY2026
 3	Repository Maintenance	85	FY2026
 4	Large File Upload	60	FY2026
-5	Bug	24	FY2026
+5	Bug	25	FY2026
 6	Account update	23	FY2026
-7	Installation inquiry	12	FY2026
+7	Installation inquiry	16	FY2026
 8	Harvesting	8	FY2026
 9	Data Deletion request	3	FY2026
 10	Download Metrics	3	FY2026
